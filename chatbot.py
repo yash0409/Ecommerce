@@ -6,7 +6,7 @@ from sentence_transformers import SentenceTransformer
 
 # --- 1. CONFIGURATION ---
 # Get your key from https://openrouter.ai/settings/keys
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = "Enter You Key"
 # Model format is "provider/model-name"
 MODEL_ID = "google/gemini-2.0-flash-001" 
 
