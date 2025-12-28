@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "name": "Honeycrisp Apples",
+    "category": "Produce",
+    "description": "Crisp, juicy premium apples known for a perfect balance of sweet and tart flavors. Ideal for snacking or salads.",
+    "tags": ["fruit", "snack", "fresh", "sweet", "tart"]
+  },
+  {
+    "id": 2,
+    "name": "Organic Baby Spinach",
+    "category": "Produce",
+    "description": "Pre-washed, tender young spinach leaves. High in iron and vitamins; perfect for green smoothies or fresh salads.",
+    "tags": ["vegetable", "greens", "organic", "superfood", "salad"]
+  },
+  {
+    "id": 3,
+    "name": "Hass Avocado",
+    "category": "Produce",
+    "description": "Creamy, pebbly-skinned avocados rich in healthy monounsaturated fats. Essential for guacamole or toast toppers.",
+    "tags": ["healthy fats", "produce", "creamy", "keto", "vegan"]
+  },
+  {
+    "id": 4,
+    "name": "Whole Carrots (Bunch)",
+    "category": "Produce",
+    "description": "Earthy and sweet root vegetables with green tops attached. Great for roasting, juicing, or raw snacking.",
+    "tags": ["vegetable", "root", "fresh", "sweet", "cooking"]
+  },
+  {
+    "id": 5,
+    "name": "English Cucumber",
+    "category": "Produce",
+    "description": "Seedless, thin-skinned cucumber with a mild, refreshing crunch. No peeling required; great for Mediterranean dishes.",
+    "tags": ["vegetable", "low-calorie", "fresh", "crunchy"]
+  },
+  {
+    "id": 6,
+    "name": "Greek Yogurt (Plain)",
+    "category": "Dairy",
+    "description": "Thick, strained yogurt high in protein and probiotics. Use as a breakfast base or a sour cream substitute.",
+    "tags": ["dairy", "protein", "breakfast", "fermented", "probiotics"]
+  },
+  {
+    "id": 7,
+    "name": "Unsalted Butter",
+    "category": "Dairy",
+    "description": "80% milkfat creamery butter. The gold standard for baking where precise salt control is required.",
+    "tags": ["dairy", "baking", "cooking", "fat", "ingredient"]
+  },
+  {
+    "id": 8,
+    "name": "Large White Eggs",
+    "category": "Dairy",
+    "description": "Grade A versatile protein source for breakfast, binding recipes, or leavening cakes.",
+    "tags": ["protein", "breakfast", "eggs", "baking", "staple"]
+  },
+  {
+    "id": 9,
+    "name": "Oat Milk (Original)",
+    "category": "Dairy Alternatives",
+    "description": "Creamy, plant-based milk alternative. Nut-free and dairy-free; excellent for coffee and cereal.",
+    "tags": ["vegan", "dairy-free", "plant-based", "beverage", "oat"]
+  },
+  {
+    "id": 10,
+    "name": "Sharp Cheddar Cheese",
+    "category": "Dairy",
+    "description": "Aged cow's milk cheese with a bold, tangy bite. Melts well for sauces or sandwiches.",
+    "tags": ["cheese", "snack", "tangy", "cooking", "dairy"]
+  },
+  {
+    "id": 11,
+    "name": "Quinoa (White)",
+    "category": "Pantry",
+    "description": "An ancient grain and complete plant protein. Fluffy texture with a slightly nutty flavor.",
+    "tags": ["grain", "gluten-free", "protein", "health", "vegan"]
+  },
+  {
+    "id": 12,
+    "name": "Extra Virgin Olive Oil",
+    "category": "Pantry",
+    "description": "Cold-pressed, first-harvest oil. Best for salad dressings, finishing drizzles, or low-heat sautéing.",
+    "tags": ["oil", "cooking", "mediterranean", "healthy fats", "dressing"]
+  },
+  {
+    "id": 13,
+    "name": "Black Beans (Canned)",
+    "category": "Pantry",
+    "description": "Pre-cooked, fiber-rich legumes. Essential for chili, tacos, and vegetarian protein bowls.",
+    "tags": ["legume", "canned", "protein", "fiber", "quick-meal"]
+  },
+  {
+    "id": 14,
+    "name": "Rolled Oats",
+    "category": "Pantry",
+    "description": "Old-fashioned whole grain oats. High in fiber; perfect for morning oatmeal or homemade granola bars.",
+    "tags": ["grain", "breakfast", "fiber", "whole-grain", "baking"]
+  },
+  {
+    "id": 15,
+    "name": "Peanut Butter (Creamy)",
+    "category": "Pantry",
+    "description": "Smooth, roasted nut butter. A protein-dense spread for sandwiches or smoothies.",
+    "tags": ["nuts", "protein", "spread", "snack", "creamy"]
+  },
+  {
+    "id": 16,
+    "name": "Marinara Sauce",
+    "category": "Pantry",
+    "description": "Classic Italian tomato sauce simmered with basil, garlic, and onions.",
+    "tags": ["pasta", "sauce", "tomato", "italian", "dinner"]
+  },
+  {
+    "id": 17,
+    "name": "Basmati Rice",
+    "category": "Pantry",
+    "description": "Long-grain aromatic rice known for its fragrance and non-sticky texture. Pairs perfectly with curries.",
+    "tags": ["grain", "rice", "aromatic", "staple", "side-dish"]
+  },
+  {
+    "id": 18,
+    "name": "Chickpea Pasta",
+    "category": "Pantry",
+    "description": "A gluten-free, high-protein alternative to traditional wheat pasta.",
+    "tags": ["gluten-free", "protein", "pasta", "healthy", "vegan"]
+  },
+  {
+    "id": 19,
+    "name": "Chicken Breast",
+    "category": "Meat & Seafood",
+    "description": "Lean, high-protein poultry. Versatile for grilling, poaching, or stir-frying.",
+    "tags": ["meat", "poultry", "lean", "protein", "dinner"]
+  },
+  {
+    "id": 20,
+    "name": "Atlantic Salmon Fillet",
+    "category": "Meat & Seafood",
+    "description": "Rich in Omega-3 fatty acids. A firm-fleshed fish that is excellent pan-seared or baked.",
+    "tags": ["fish", "seafood", "omega-3", "healthy", "protein"]
+  },
+  {
+    "id": 21,
+    "name": "Fresh Cilantro",
+    "category": "Produce",
+    "description": "A fragrant herb with citrusy notes, commonly used in Mexican, Thai, and Indian cuisines.",
+    "tags": ["herb", "fresh", "seasoning", "cooking", "garnishing"]
+  },
+  {
+    "id": 22,
+    "name": "Yellow Onions",
+    "category": "Produce",
+    "description": "Versatile cooking onions with a sharp raw flavor that mellows into deep sweetness when caramelized.",
+    "tags": ["vegetable", "base", "cooking", "staple", "flavor"]
+  },
+  {
+    "id": 23,
+    "name": "Red Seedless Grapes",
+    "category": "Produce",
+    "description": "Sweet, firm, and juicy grapes. A convenient, low-calorie snack or addition to cheese boards.",
+    "tags": ["fruit", "snack", "fresh", "sweet"]
+  },
+  {
+    "id": 24,
+    "name": "Portobello Mushroom Caps",
+    "category": "Produce",
+    "description": "Large, meaty mushrooms with a savory umami flavor. Often used as a plant-based burger alternative.",
+    "tags": ["vegetable", "vegan", "umami", "meat-substitute", "grilling"]
+  },
+  {
+    "id": 25,
+    "name": "Fresh Lemons",
+    "category": "Produce",
+    "description": "Zesty and acidic citrus fruit. Used for juice, zest, and garnishes to brighten both sweet and savory dishes.",
+    "tags": ["citrus", "fruit", "acid", "cooking", "beverage"]
+  },
+  {
+    "id": 26,
+    "name": "Almond Milk",
+    "category": "Dairy Alternatives",
+    "description": "Low-calorie nut milk with a subtle nutty flavor. Keto-friendly and lactose-free.",
+    "tags": ["vegan", "dairy-free", "low-calorie", "beverage", "keto"]
+  },
+  {
+    "id": 27,
+    "name": "Heavy Whipping Cream",
+    "category": "Dairy",
+    "description": "High-fat dairy cream used for making homemade whipped cream or thickening pasta sauces.",
+    "tags": ["dairy", "fat", "baking", "cooking", "rich"]
+  },
+  {
+    "id": 28,
+    "name": "Kimchi (Mild)",
+    "category": "Refrigerated",
+    "description": "Traditional Korean fermented cabbage with ginger and garlic. Rich in natural probiotics.",
+    "tags": ["fermented", "probiotics", "korean", "spicy", "gut-health"]
+  },
+  {
+    "id": 29,
+    "name": "All-Purpose Flour",
+    "category": "Pantry",
+    "description": "A versatile wheat flour with medium protein content, suitable for most baking projects.",
+    "tags": ["baking", "staple", "wheat", "ingredient", "flour"]
+  },
+  {
+    "id": 30,
+    "name": "Raw Honey",
+    "category": "Pantry",
+    "description": "Unfiltered, natural sweetener gathered from wildflowers. Great for tea or drizzling over yogurt.",
+    "tags": ["sweetener", "natural", "honey", "tea", "raw"]
+  },
+  {
+    "id": 31,
+    "name": "Diced Tomatoes",
+    "category": "Pantry",
+    "description": "Vine-ripened tomatoes chopped and preserved in juice. A pantry staple for soups and stews.",
+    "tags": ["canned", "vegetable", "tomato", "cooking", "staple"]
+  },
+  {
+    "id": 32,
+    "name": "Soy Sauce (Low Sodium)",
+    "category": "Pantry",
+    "description": "Savory, salty fermented condiment. Provides umami flavor to stir-fries and marinades.",
+    "tags": ["asian", "sauce", "umami", "salty", "condiment"]
+  },
+  {
+    "id": 33,
+    "name": "Ground Coffee (Medium Roast)",
+    "category": "Pantry",
+    "description": "Balanced coffee beans with notes of chocolate and nuttiness. Suitable for drip brewers.",
+    "tags": ["caffeine", "beverage", "coffee", "morning", "drink"]
+  },
+  {
+    "id": 34,
+    "name": "Sea Salt (Fine Grain)",
+    "category": "Pantry",
+    "description": "Pure salt harvested from evaporated ocean water. Essential for seasoning and mineral balance.",
+    "tags": ["seasoning", "salt", "essential", "mineral", "cooking"]
+  },
+  {
+    "id": 35,
+    "name": "Dark Chocolate Bar (70% Cacao)",
+    "category": "Pantry",
+    "description": "Rich, bittersweet chocolate with high antioxidant content. A sophisticated snack.",
+    "tags": ["snack", "sweet", "chocolate", "antioxidant", "treat"]
+  },
+  {
+    "id": 36,
+    "name": "Ground Beef (80/20)",
+    "category": "Meat & Seafood",
+    "description": "Flavorful beef with a 20% fat content, making it ideal for juicy burgers and meatloaf.",
+    "tags": ["meat", "beef", "protein", "grilling", "dinner"]
+  },
+  {
+    "id": 37,
+    "name": "Smoked Bacon",
+    "category": "Meat & Seafood",
+    "description": "Thick-cut pork belly cured and smoked over hickory wood for a savory, salty crunch.",
+    "tags": ["meat", "pork", "breakfast", "salty", "flavor"]
+  },
+  {
+    "id": 38,
+    "name": "Frozen Shrimp",
+    "category": "Frozen",
+    "description": "Quick-thawing seafood convenient for pasta, tacos, or shrimp cocktail.",
+    "tags": ["seafood", "shrimp", "frozen", "quick-meal", "protein"]
+  },
+  {
+    "id": 39,
+    "name": "Sparkling Water (Lime)",
+    "category": "Beverages",
+    "description": "Calorie-free carbonated water with a refreshing hint of natural citrus oils.",
+    "tags": ["drink", "water", "sparkling", "low-calorie", "citrus"]
+  },
+  {
+    "id": 40,
+    "name": "Tortilla Chips",
+    "category": "Snacks",
+    "description": "Crunchy corn chips made from nixtamalized corn. Perfect for salsa and queso.",
+    "tags": ["snack", "crunchy", "corn", "party-food", "chips"]
+  },
+  {
+    "id": 41,
+    "name": "Mixed Nuts (Unsalted)",
+    "category": "Snacks",
+    "description": "A blend of almonds, cashews, pecans, and walnuts. A heart-healthy, energizing snack.",
+    "tags": ["snack", "healthy", "nuts", "protein", "vegan"]
+  },
+  {
+    "id": 42,
+    "name": "Green Tea Bags",
+    "category": "Beverages",
+    "description": "Antioxidant-rich tea leaves with a light, grassy flavor and gentle caffeine boost.",
+    "tags": ["drink", "tea", "antioxidant", "caffeine", "warm"]
+  },
+  {
+    "id": 43,
+    "name": "Pretzels (Twists)",
+    "category": "Snacks",
+    "description": "Baked, salty snack with a satisfying crunch. Low in fat and kid-friendly.",
+    "tags": ["snack", "crunchy", "salty", "low-fat", "baked"]
+  },
+  {
+    "id": 44,
+    "name": "Multi-Surface Cleaner",
+    "category": "Household",
+    "description": "A versatile spray that removes grease and grime from countertops and appliances.",
+    "tags": ["cleaning", "supplies", "household", "spray", "hygiene"]
+  },
+  {
+    "id": 45,
+    "name": "Dish Soap (Lemon Scent)",
+    "category": "Household",
+    "description": "Concentrated liquid soap that cuts through tough grease while being gentle on hands.",
+    "tags": ["cleaning", "dishes", "soap", "kitchen", "hygiene"]
+  },
+  {
+    "id": 46,
+    "name": "Paper Towels (2-Ply)",
+    "category": "Household",
+    "description": "High-absorbency paper sheets for cleaning spills and household drying tasks.",
+    "tags": ["cleaning", "paper", "supplies", "absorbent", "household"]
+  },
+  {
+    "id": 47,
+    "name": "Liquid Hand Soap",
+    "category": "Household",
+    "description": "Moisturizing soap designed to kill germs without drying out the skin.",
+    "tags": ["soap", "hygiene", "hands", "cleaning", "moisturizing"]
+  },
+  {
+    "id": 48,
+    "name": "Trash Bags (13 Gallon)",
+    "category": "Household",
+    "description": "Durable, leak-proof kitchen bags with a drawstring closure.",
+    "tags": ["waste", "bags", "kitchen", "household", "cleaning"]
+  },
+  {
+    "id": 49,
+    "name": "Hummus (Classic)",
+    "category": "Refrigerated",
+    "description": "A smooth blend of chickpeas, tahini, lemon, and garlic. A fiber-rich dip.",
+    "tags": ["dip", "vegan", "mediterranean", "snack", "healthy"]
+  },
+  {
+    "id": 50,
+    "name": "Whole Milk",
+    "category": "Dairy",
+    "description": "Fresh, vitamin D-fortified cow's milk with a rich, creamy texture.",
+    "tags": ["dairy", "beverage", "calcium", "milk", "staple"]
+  }
+]

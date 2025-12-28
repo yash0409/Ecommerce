@@ -1,0 +1,11 @@
+# Ignore Streamlit secrets and local config
+.streamlit/
+secrets.toml
+
+# Ignore virtual environments
+venv/
+.env
+
+# Ignore large/unnecessary files
+__pycache__/
+*.pyc
